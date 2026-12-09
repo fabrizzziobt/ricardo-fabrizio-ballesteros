@@ -30,9 +30,9 @@
                 <div class="logo">
                     <a href="index.html">Ricardo F. Ballesteros</a>
                 </div>
-                <div class="menu-toggle" id="menu-toggle">
-                    <span>Test</span>
-                    <span>Test</span>
+                <div class="menu-toggle" id="menu-toggle" role="button" tabindex="0" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
                     <span></span>
                 </div>
                 <ul class="nav-menu" id="nav-menu">
@@ -283,7 +283,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; <span id="current-year"></span> Your Name. All Rights Reserved.</p>
+            <p>&copy; <span id="current-year"></span> Ricardo F. Ballesteros. All Rights Reserved.</p>
             <div class="social-links">
                 <a href="https://github.com/fabrizzziobt" target="_blank">GitHub</a>
                 <a href="https://www.linkedin.com/in/ricardo-fabrizio-ballesteros/" target="_blank">LinkedIn</a>
@@ -291,6 +291,30 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const currentYear = document.getElementById('current-year');
+
+        if (currentYear) {
+            currentYear.textContent = new Date().getFullYear();
+        }
+
+        if (menuToggle && navMenu) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = navMenu.classList.toggle('active');
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            navMenu.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+    </script>
 
 </body>
 
