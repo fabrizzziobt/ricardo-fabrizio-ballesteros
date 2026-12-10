@@ -25,6 +25,7 @@ A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScri
 
 - `index.html` — Single-page markup, inline mobile menu script, footer year script, and constellation canvas animation.
 - `styles.css` — Global theme variables, responsive layout rules, and section styling.
+- `images/` — SVG company logos (`G10X-logo.svg`, `xceptance_logo.svg`) used in the Career section.
 - `package.json` — Project metadata and `serve` dev dependency (`yarn start` to serve locally).
 
 ## Site Sections
@@ -36,7 +37,11 @@ A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScri
 - **About (`#about`)**: Brief background summary.
   - *Special features*: Direct link to open/download the resume PDF (`RicardoBallesteros_WithProjects2026.pdf`).
 - **Career (`#career`)**: Work history cards (`.job-card`) listing roles, companies, locations, and dates.
-  - *Special features*: Highlighted responsibility keywords (`.job-key-words`) and responsive card stacking on mobile.
+  - *Special features*:
+    - Highlighted responsibility keywords (`.job-key-words`).
+    - Clickable `h4.company` headings linking to each company's website (`https://www.g10x.com/` for G10X, Inc. and `https://www.xceptance.com/en/` for Xceptance Software Technologies Inc.) with `target="_blank" rel="noopener noreferrer"`.
+    - Clickable `.company-logo-link` SVG badges inside `.job-links-sources` (`company-logo-link--g10x` wrapping `./images/G10X-logo.svg` at `height: 60px`; `company-logo-link--xceptance` wrapping `./images/xceptance_logo.svg` at `height: 28px; max-width: 160px;`) with bordered badge styling and hover lift/highlight.
+    - Responsive `.job-details` layout: on desktop (`> 768px`), uses flex layout with `.job-responsibilities` (`75%`) and `.job-links-sources` (`25%`, right-aligned under `.job-length`); on mobile (`<= 768px`), resets `.job-details` to `display: block` and stacks `.job-links-sources` left-aligned below `.job-responsibilities`.
 - **Projects and Volunteering (`#projects`)**: Showcase of projects and volunteering experience.
   - *Special features*: Responsive CSS Grid (`.projects-grid`) layout for project cards.
 - **Skills (`#skills`)**: Categorized technical skills across six groups: *Programming Languages*, *Automation*, *QA Practices*, *AI*, *CI/CD*, and *Other Technologies*.
