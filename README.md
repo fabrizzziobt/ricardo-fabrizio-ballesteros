@@ -12,7 +12,7 @@ A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScri
 
 - **Header & Navigation**: Fixed top bar with anchor links (`#about`, `#career`, `#projects`, `#skills`) and a responsive hamburger menu (`#menu-toggle` / `#nav-menu`) for viewports `<= 768px`, paired with `scroll-padding-top: 120px` for clean anchor scrolling.
 - **Hero (`#hero`)**: Full-viewport introduction layered over an interactive constellation canvas (`#node-canvas`) with a primary call-to-action button.
-- **About (`#about`)**: Brief background summary and a link to download the resume (`resume.pdf`).
+- **About (`#about`)**: Brief background summary and a link to open/download the resume (`RicardoBallesteros_WithProjects2026.pdf`).
 - **Career (`#career`)**: Work history cards (`.job-card`) listing roles, companies, locations, dates, and highlighted responsibility keywords (`.job-key-words`), stacking cleanly on mobile.
 - **Projects and Volunteering (`#projects`)**: Responsive CSS Grid (`.projects-grid`) for project and volunteering cards.
 - **Skills (`#skills`)**: Three-column CSS Grid (`.skills-container`) on desktop that collapses into a centered vertical stack on mobile (`<= 768px`).
