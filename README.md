@@ -2,6 +2,25 @@
 
 A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScript.
 
+## Setup & Local Development
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/)
+- [Yarn](https://yarnpkg.com/)
+
+### Run Locally
+
+1. Install dependencies:
+   ```bash
+   yarn install
+   ```
+2. Start the local static server (`serve`):
+   ```bash
+   yarn start
+   ```
+   Then open the local URL printed in the terminal in your browser.
+
 ## Project Structure
 
 - `index.html` — Single-page markup, inline mobile menu script, footer year script, and constellation canvas animation.
@@ -10,13 +29,20 @@ A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScri
 
 ## Site Sections
 
-- **Header & Navigation**: Fixed top bar with anchor links (`#about`, `#career`, `#projects`, `#skills`) and a responsive hamburger menu (`#menu-toggle` / `#nav-menu`) for viewports `<= 768px`, paired with `scroll-padding-top: 120px` for clean anchor scrolling.
-- **Hero (`#hero`)**: Full-viewport introduction layered over an interactive constellation canvas (`#node-canvas`) with a primary call-to-action button.
-- **About (`#about`)**: Brief background summary and a link to open/download the resume (`RicardoBallesteros_WithProjects2026.pdf`).
-- **Career (`#career`)**: Work history cards (`.job-card`) listing roles, companies, locations, dates, and highlighted responsibility keywords (`.job-key-words`), stacking cleanly on mobile.
-- **Projects and Volunteering (`#projects`)**: Responsive CSS Grid (`.projects-grid`) for project and volunteering cards.
-- **Skills (`#skills`)**: Three-column CSS Grid (`.skills-container`) on desktop that collapses into a centered vertical stack on mobile (`<= 768px`).
-- **Footer**: Copyright line with a dynamically populated `#current-year` and social links.
+- **Header & Navigation**: Fixed top bar with anchor links (`#about`, `#career`, `#projects`, `#skills`).
+  - *Special features*: Responsive hamburger menu (`#menu-toggle` / `#nav-menu`) with `aria-expanded` state updates for viewports `<= 768px`, auto-closing on link click, and `scroll-padding-top: 120px` for clean anchor scrolling.
+- **Hero (`#hero`)**: Full-viewport introduction with a primary call-to-action button.
+  - *Special features*: Interactive 2D `<canvas>` constellation dots background (`#node-canvas`) with cursor-proximity connecting lines and `prefers-reduced-motion: reduce` support (see [Constellation Background](#constellation-background-node-canvas) below).
+- **About (`#about`)**: Brief background summary.
+  - *Special features*: Direct link to open/download the resume PDF (`RicardoBallesteros_WithProjects2026.pdf`).
+- **Career (`#career`)**: Work history cards (`.job-card`) listing roles, companies, locations, and dates.
+  - *Special features*: Highlighted responsibility keywords (`.job-key-words`) and responsive card stacking on mobile.
+- **Projects and Volunteering (`#projects`)**: Showcase of projects and volunteering experience.
+  - *Special features*: Responsive CSS Grid (`.projects-grid`) layout for project cards.
+- **Skills (`#skills`)**: Categorized technical skills across six groups: *Programming Languages*, *Automation*, *QA Practices*, *AI*, *CI/CD*, and *Other Technologies*.
+  - *Special features*: Three-column CSS Grid (`.skills-container`) on desktop that collapses into a centered single-column stack on mobile (`<= 768px`).
+- **Footer**: Copyright line and social links (GitHub, LinkedIn).
+  - *Special features*: Dynamically populated copyright year (`#current-year`) via inline JavaScript.
 
 ## Constellation Background (`#node-canvas`)
 
