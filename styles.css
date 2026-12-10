@@ -297,6 +297,54 @@ header {
     position: relative;
   }
 
+  .company a {
+    color: inherit;
+  }
+
+  .company a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+  }
+
+  .job-links-sources {
+    width: 25%;
+    text-align: right;
+    margin-top: 8px;
+  }
+
+  .company-logo-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--light-bg);
+    transition: var(--transition);
+  }
+
+  .company-logo-link img {
+    height: 28px;
+    width: auto;
+    max-width: 240px;
+    display: block;
+    object-fit: contain;
+  }
+
+  .company-logo-link--g10x img {
+    height: 60px;
+  }
+
+  .company-logo-link--xceptance img {
+    height: 28px;
+    max-width: 160px;
+  }
+
+  .company-logo-link:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
   div.job-length {
     width: 25%;
     float: right;
@@ -305,9 +353,14 @@ header {
 
   .job-details {
     clear: both;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
   }
 
   .job-responsibilities { 
+    flex: 0 1 75%;
     max-width: 75%;
   
 
@@ -420,8 +473,18 @@ header {
       text-align: left;
     }
 
+    .job-details {
+      display: block;
+    }
+
     .job-responsibilities {
       max-width: 100%;
+    }
+
+    .job-links-sources {
+      width: 100%;
+      text-align: left;
+      margin-top: 16px;
     }
 
     .skills-container {
