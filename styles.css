@@ -264,6 +264,43 @@ header {
     gap: 30px;
   }
 
+  .project-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--bg-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+  }
+
+  .project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .project-details {
+    padding: 20px;
+  }
+
+  .project-details h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+  }
+
+  .project-details p {
+    color: var(--light-text);
+    margin-bottom: 12px;
+  }
+
+  .project-details p:first-of-type {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .project-details p:last-child {
+    margin-bottom: 0;
+  }
+
   /*Career Section*/
   .job-card{
     margin: 25px 50px;
