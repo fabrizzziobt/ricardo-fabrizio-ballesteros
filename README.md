@@ -43,7 +43,10 @@ A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScri
     - Clickable `.company-logo-link` SVG badges inside `.job-links-sources` (`company-logo-link--g10x` wrapping `./images/G10X-logo.svg` at `height: 60px`; `company-logo-link--xceptance` wrapping `./images/xceptance_logo.svg` at `height: 28px; max-width: 160px;`) with bordered badge styling and hover lift/highlight.
     - Responsive `.job-details` layout: on desktop (`> 768px`), uses flex layout with `.job-responsibilities` (`75%`) and `.job-links-sources` (`25%`, right-aligned under `.job-length`); on mobile (`<= 768px`), resets `.job-details` to `display: block` and stacks `.job-links-sources` left-aligned below `.job-responsibilities`.
 - **Projects and Volunteering (`#projects`)**: Showcase of projects and volunteering experience.
-  - *Special features*: Responsive CSS Grid (`.projects-grid`) layout for project cards.
+  - *Special features*:
+    - Responsive CSS Grid (`.projects-grid`) layout for project cards.
+    - Styled `.project-card` containers with rounded corners, elevation shadow, and a hover lift transition (`translateY(-6px)`).
+    - `.project-details` typography hierarchy featuring a primary-colored (`var(--primary-color)`) `h3` title, bold dark subtitle (`p:first-of-type`), and muted description text (`var(--light-text)`).
 - **Skills (`#skills`)**: Categorized technical skills across six groups: *Programming Languages*, *Automation*, *QA Practices*, *AI*, *CI/CD*, and *Other Technologies*.
   - *Special features*: Three-column CSS Grid (`.skills-container`) on desktop that collapses into a centered single-column stack on mobile (`<= 768px`).
 - **Footer**: Copyright line and social links (GitHub, LinkedIn).
